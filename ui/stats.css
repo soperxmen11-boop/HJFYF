@@ -1,0 +1,12 @@
+
+/* ui/stats.css */
+.kp-stats h2{ margin:0 0 8px 0; font-weight: 900; }
+.kp-stats .row{ display:flex; gap:12px; flex-wrap:wrap; margin:8px 0; }
+.kp-stats .pill{
+  display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:14px;
+  background: rgba(0,0,0,.05); font-weight:800;
+}
+.kp-actions{ display:flex; gap:10px; margin-top:12px; }
+.kp-btn{ border:0; border-radius:12px; padding:10px 14px; font-weight:900; cursor:pointer; box-shadow:0 8px 18px rgba(0,0,0,.15); }
+.kp-btn.primary{ background: linear-gradient(145deg,#8A4DFF,#FF6FD8); color:#fff; }
+.kp-btn.secondary{ background:#fff; }
